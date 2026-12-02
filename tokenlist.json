@@ -1,9 +1,9 @@
 {
   "name": "Stove Tokenized Stocks List",
-  "timestamp": "2026-12-01T07:06:46.061Z",
+  "timestamp": "2026-12-02T02:20:27.450Z",
   "version": {
     "major": 2,
-    "minor": 0,
+    "minor": 1,
     "patch": 0
   },
   "logoURI": "https://cdn.habittrade.com/icons/tokens/logo.png",
@@ -142,6 +142,17 @@
       "name": "如祺出行 (Stove Tokenized Stocks)",
       "decimals": 18,
       "logoURI": "https://cdn.habittrade.com/icons/tokens/RQCXs.png",
+      "tags": [
+        "stove"
+      ]
+    },
+    {
+      "chainId": 97,
+      "address": "0x9ce2c3f5f1ecbddb8fc098c5e6a87af515a01ddd",
+      "symbol": "RRs",
+      "name": "Rainbow Robotics (Stove Tokenized Stocks)",
+      "decimals": 18,
+      "logoURI": "https://cdn.habittrade.com/icons/tokens/RRs.png",
       "tags": [
         "stove"
       ]
@@ -379,6 +390,17 @@
     },
     {
       "chainId": 421614,
+      "address": "0x66189004d62c1eec85f3a55e7bfb061f5ef88f12",
+      "symbol": "RRs",
+      "name": "Rainbow Robotics (Stove Tokenized Stocks)",
+      "decimals": 18,
+      "logoURI": "https://cdn.habittrade.com/icons/tokens/RRs.png",
+      "tags": [
+        "stove"
+      ]
+    },
+    {
+      "chainId": 421614,
       "address": "0x66ffcda9d6b1e57581959e0d31ea1eaa005d91cc",
       "symbol": "SDIs",
       "name": "三星SDI (Stove Tokenized Stocks)",
@@ -604,6 +626,17 @@
       "name": "如祺出行 (Stove Tokenized Stocks)",
       "decimals": 18,
       "logoURI": "https://cdn.habittrade.com/icons/tokens/RQCXs.png",
+      "tags": [
+        "stove"
+      ]
+    },
+    {
+      "chainId": 688689,
+      "address": "0xdebe44aeaa2654a37c6a524fe6ea2653bee5a752",
+      "symbol": "RRs",
+      "name": "Rainbow Robotics (Stove Tokenized Stocks)",
+      "decimals": 18,
+      "logoURI": "https://cdn.habittrade.com/icons/tokens/RRs.png",
       "tags": [
         "stove"
       ]
